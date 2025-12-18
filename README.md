@@ -1,0 +1,1 @@
+[![say-hello](https://github.com/ShukaOriginal/CI-action-project-1/actions/workflows/say-hello.yml/badge.svg?branch=main)](https://github.com/ShukaOriginal/CI-action-project-1/actions/workflows/say-hello.yml)
